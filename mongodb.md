@@ -14,8 +14,6 @@ Database
 Collection -> table
 Documents -> data
 
-https://www.youtube.com/watch?v=mV3qKK4b7iI&list=RDmV3qKK4b7iI&start_radio=1
-
 shell
 
 > db.flights.insertOne({})
